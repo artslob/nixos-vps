@@ -16,7 +16,7 @@ nixos-rebuild, agenix, wireguard-tools, qrencode.
 - Read one option value: `nix eval .#nixosConfigurations.vps.config.<option.path>`
 - Deploy (the user does this; `vps` is an ssh host alias):
   `nixos-rebuild switch --flake .#vps --target-host vps --verbose --sudo`
-- Update inputs: `nix flake update`. The nixpkgs channel is pinned in `flake.nix` (`nixos-26.05` now).
+- Update inputs: `nix flake update`. The nixpkgs channel is pinned in `flake.nix` (`nixos-26.11` now).
 
 ## Layout
 
@@ -70,5 +70,5 @@ private keys: do not read them, print them or commit them.
 
 ## Git
 
-- `master` is the default branch. Work happens on a branch named after the nixpkgs release (now `26.05`).
+- `master` is the default branch. Work happens on a branch named after the nixpkgs release (now `26.11`).
 - Commit messages: short, lowercase, imperative (`add ipad to wireguard`, `update lock`).
